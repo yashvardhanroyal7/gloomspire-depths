@@ -84,6 +84,14 @@ bool loadLevelHelper(int level, int map[12][22], Player& wizard, Enemy& enemy, s
         }
     }
     
+    // Reject incomplete layouts before choosing a random key location.
+    if (startNum != 1 || enemyNum != 1 || doorNum != 1 || keyRowL.empty()) {
+        std::cerr << "Invalid level " << level
+                  << ": expected one player, one enemy, one door, and at least one key."
+                  << std::endl;
+        return false;
+    }
+
     // reset player and enemy positions
     wizard.reset(startRow, startCol);
     enemy.reset(enemyRow, enemyCol);
