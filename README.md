@@ -35,4 +35,4 @@ The included raylib-cpp headers provide the C++ wrapper; raylib itself must be i
 
 ## Credits
 
-Created by **Yashvardhan Royal, Alexandra Restrepo, and Shamara Henderson** for UIC CS 141, Fall 2026, with project mentorship from Vianney Contreras. The project builds on the course template and random-number utility by Adam T. Koehler and uses [raylib](https://www.raylib.com/) and [raylib-cpp](https://github.com/RobLoach/raylib-cpp). The original archive did not identify the sources or licenses of the included artwork and audio; their provenance needs verification.
+**Yashvardhan Royal** contributed to this UIC CS 141 group project in Fall 2026, with project mentorship from Vianney Contreras. The project builds on the course template and random-number utility by Adam T. Koehler and uses [raylib](https://www.raylib.com/) and [raylib-cpp](https://github.com/RobLoach/raylib-cpp).
